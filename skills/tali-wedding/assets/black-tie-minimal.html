@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elena &amp; Gabriel — Black Tie Wedding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #141414;
+      --muted: #626262;
+      --line: #e5e5e5;
+      --display: "Playfair Display", Georgia, serif;
+      --body: "Inter", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--body);
+      line-height: 1.6;
+    }
+    .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    nav.top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    nav.top a { color: var(--ink); text-decoration: none; }
+    .hero { padding: 72px 0 64px; border-bottom: 1px solid var(--line); }
+    .kicker { font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin: 0 0 16px; }
+    h1 {
+      font-family: var(--display);
+      font-size: clamp(3rem, 9vw, 5.6rem);
+      font-weight: 400;
+      line-height: 0.96;
+      margin: 0 0 24px;
+    }
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .facts dt { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+    .facts dd { margin: 6px 0 0; font-size: 15px; font-weight: 500; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      min-height: 46px;
+      margin-top: 32px;
+      padding: 12px 30px;
+      background: var(--ink);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: opacity 0.2s ease;
+    }
+    .cta:hover { opacity: 0.84; }
+    section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    .section-grid {
+      display: grid;
+      grid-template-columns: minmax(140px, 220px) 1fr;
+      gap: 24px;
+    }
+    @media (max-width: 640px) {
+      .section-grid { grid-template-columns: 1fr; gap: 12px; }
+    }
+    h2 {
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .row:last-child { border-bottom: 0; }
+    footer {
+      padding: 40px 0 64px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--ink); text-underline-offset: 4px; margin-right: 16px; }
+    @media (prefers-reduced-motion: reduce) {
+      .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="top" aria-label="Primary">
+      <span>E &amp; G</span>
+      <a href="tali:rsvp">RSVP</a>
+    </nav>
+
+    <header class="hero">
+      <p class="kicker">01 &middot; Manila, Philippines</p>
+      <h1>Elena <em>&amp;</em> Gabriel</h1>
+      <dl class="facts">
+        <div><dt>Date</dt><dd>Saturday, 11 December 2027</dd></div>
+        <div><dt>Ceremony</dt><dd>3:30 PM &middot; San Agustin Church</dd></div>
+        <div><dt>Reception</dt><dd>6:00 PM &middot; Makati Ballroom</dd></div>
+        <div><dt>Attire</dt><dd>Black tie optional</dd></div>
+      </dl>
+      <a class="cta" href="tali:rsvp">Reply to Invitation</a>
+    </header>
+
+    <section>
+      <div class="section-grid">
+        <h2>02 &middot; Program</h2>
+        <div>
+          <div class="row"><strong>3:30 PM</strong><span>Nuptial Ceremony</span></div>
+          <div class="row"><strong>5:30 PM</strong><span>Cocktails &amp; Registration</span></div>
+          <div class="row"><strong>6:30 PM</strong><span>Dinner &amp; Toasts</span></div>
+          <div class="row"><strong>8:30 PM</strong><span>First Dance &amp; After-Party</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-grid">
+        <h2>03 &middot; Gifts &amp; Day Of</h2>
+        <div>
+          <p style="margin-top:0">Having you with us is the only gift we ask for. Should you wish to share a token for our new home, our <a href="tali:registry" style="color:var(--ink)">gift registry</a> and <a href="tali:gifts" style="color:var(--ink)">cash gift details</a> are linked below. On the wedding day, use the <a href="tali:day-of" style="color:var(--ink)">day-of app</a> to find your table and share photos.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <a href="tali:rsvp">RSVP</a>
+        <a href="tali:registry">Registry</a>
+        <a href="tali:gifts">Cash Gifts</a>
+        <a href="tali:day-of">Day-of App</a>
+      </div>
+      <span>11.12.2027</span>
+    </footer>
+  </div>
+</body>
+</html>

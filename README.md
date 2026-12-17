@@ -1,5 +1,7 @@
 # Tali Wedding Skill & MCP Templates
 
+[![mcptry](https://mcptry.com/badge/com.taliwedding/tali)](https://mcptry.com/servers/com.taliwedding/tali)
+
 Build a custom wedding website with **Claude, ChatGPT, Cursor, Codex, VS Code, Windsurf, or Gemini CLI** on [Tali](https://taliwedding.com) through its official MCP server (`com.taliwedding/tali`) — without coding an RSVP backend, database, seating chart, or day-of app from scratch on Vercel or Railway.
 
 - **MCP Endpoint:** `https://taliwedding.com/api/mcp` (Streamable HTTP · OAuth 2.1 + personal keys)
